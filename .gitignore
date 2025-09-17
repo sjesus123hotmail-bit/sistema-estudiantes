@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+
+# Python cache y bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos/IDE
+.vscode/
+.idea/
+
+# Archivos temporales y sistema
+.DS_Store
+*.sqlite3
+
+# Distribución / construcción
+build/
+dist/
+*.egg-info/
+
+# Variables de entorno
+.env
+.env.*
